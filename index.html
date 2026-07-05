@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Loco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Intro splash -->
+  <section id="intro" class="intro" aria-hidden="true">
+    <div class="intro-grain"></div>
+    <div class="intro-content">
+      <h1 class="intro-mask"><span class="intro-word iw1">café</span></h1>
+      <h1 class="intro-mask"><span class="intro-word iw2">loco</span></h1>
+    </div>
+    <div class="intro-foot">
+      <span class="intro-hindi">कैफ़े लोको</span>
+    </div>
+  </section>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-left"><a href="#menu" class="nav-link">Menu</a></div>
+    <div class="nav-center"><a href="#" class="nav-logo">café loco</a></div>
+    <div class="nav-right"><a href="#find-us" class="nav-link">Find Us</a></div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="hero" class="hero">
+    <div class="hero-bg">
+      <img src="shelves.jpg" alt="Café Loco Interior" />
+    </div>
+    <div class="hero-name">
+      <div class="hm"><span class="hw" data-d="1">café</span></div>
+      <div class="hm"><span class="hw" data-d="2">loco</span></div>
+    </div>
+    <div class="hindi-watermark">कैफ़े लोको</div>
+  </header>
+
+  <!-- The Story -->
+  <section id="story" class="section story sr">
+    <div class="story-grid">
+      <div class="story-text">
+        <span class="tiny-label">Our Story</span>
+        <h2><i>Delhi</i> meets the<br/>world.</h2>
+        <p>A space designed to inspire, comfort, and excite. We blend the vibrant, bold flavors of local streets with the refined aesthetic of modern café culture. Welcome to the neighborhood.</p>
+      </div>
+      <div class="story-img">
+        <img src="interior.jpg" alt="Café Loco Interior" style="width: 100%; height: 100%; object-fit: cover;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Menu Overview -->
+  <section id="menu-overview" class="section menu-overview">
+    <div class="menu-ov-head sr">
+      <span class="tiny-label">What we serve</span>
+    </div>
+    <ul class="menu-list">
+      <li class="menu-list-item sr" data-img="coffee.jpg">
+        <h3><i>fresh</i> beverages</h3>
+      </li>
+      <li class="menu-list-item sr" data-img="food.jpg">
+        <h3><i>sweet</i> spreads</h3>
+      </li>
+      <li class="menu-list-item sr" data-img="kulcha.jpg">
+        <h3><i>hearty</i> mains</h3>
+      </li>
+      <li class="menu-list-item sr" data-img="bar.png">
+        <h3><i>local</i> brews</h3>
+      </li>
+    </ul>
+    <!-- Hover Image Target for Desktop -->
+    <div class="menu-hover-container">
+      <img src="" id="menuHoverImg" alt="Menu Preview" />
+    </div>
+  </section>
+
+  <!-- Featured Dish -->
+  <section id="featured" class="section featured">
+    <div class="feat-grid sr">
+      <div class="feat-img">
+        <img src="kulcha.jpg" alt="Butter Chicken Kulcha" style="width: 100%; height: 100%; object-fit: cover;" />
+      </div>
+      <div class="feat-text">
+        <span class="tiny-label">Menu Highlight</span>
+        <h2><i>Butter</i> Chicken<br/>Kulcha</h2>
+        <p>Experience the perfect fusion of rich, creamy butter chicken and soft, pillowy kulchas. A signature dish that brings the streets of Delhi straight to your table.</p>
+        <button class="btn">View Full Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote / Show off cafe -->
+  <section id="quote" class="section quote">
+    <blockquote>
+      <span class="quote-mark">“</span>
+      <p>A space designed to inspire, comfort, and excite. Welcome to the neighborhood.</p>
+      <cite>— Café Loco</cite>
+    </blockquote>
+  </section>
+
+  <!-- Gallery Marquee -->
+  <section id="gallery" class="section gallery">
+    <div class="gallery-head sr">
+      <h2>Gallery</h2>
+      <span class="drag-hint">Infinite Scroll</span>
+    </div>
+    <div class="gallery-track-container">
+      <div class="gallery-track" id="galleryTrack">
+        <!-- First set -->
+        <div class="gallery-item"><img src="interior.jpg" alt="Interior" /></div>
+        <div class="gallery-item tall"><img src="bar.png" alt="Bar Area" /></div>
+        <div class="gallery-item"><img src="coffee.jpg" alt="Coffee Brewing" /></div>
+        <div class="gallery-item tall"><img src="kulcha.jpg" alt="Butter Chicken Kulcha" /></div>
+        <div class="gallery-item"><img src="shelves.jpg" alt="Shelves" /></div>
+        <div class="gallery-item tall"><img src="food.jpg" alt="Food Spread" /></div>
+        <!-- Duplicate set -->
+        <div class="gallery-item"><img src="interior.jpg" alt="Interior" /></div>
+        <div class="gallery-item tall"><img src="bar.png" alt="Bar Area" /></div>
+        <div class="gallery-item"><img src="coffee.jpg" alt="Coffee Brewing" /></div>
+        <div class="gallery-item tall"><img src="kulcha.jpg" alt="Butter Chicken Kulcha" /></div>
+        <div class="gallery-item"><img src="shelves.jpg" alt="Shelves" /></div>
+        <div class="gallery-item tall"><img src="food.jpg" alt="Food Spread" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Map -->
+  <section id="find-us" class="section find-us">
+    <div class="find-grid sr">
+      <div class="find-info">
+        <h2>Find Us</h2>
+        <div class="find-details">
+          <p><strong>Address:</strong><br/>M-22, Greater Kailash-1<br/>New Delhi</p>
+          <p><strong>Hours:</strong><br/>Open daily · Closes 12 AM</p>
+        </div>
+        <div class="find-actions">
+          <a href="https://maps.app.goo.gl/5KNZvyzb9hXFyHHW9" target="_blank" class="btn">Get Directions</a>
+        </div>
+      </div>
+      <div class="find-map">
+        <iframe src="https://maps.google.com/maps?q=Cafe%20Loco,%20Greater%20Kailash-1,%20New%20Delhi&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy" title="Café Loco"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-alt">
+    <div class="footer-top-alt">
+      <a href="#" class="logo-alt">café loco</a>
+      <nav class="foot-nav">
+        <a href="#menu">Menu</a>
+        <a href="https://www.instagram.com/ingoodcoindia?igsh=YWllMDBnNWFhZXQ0" target="_blank">Instagram</a>
+      </nav>
+    </div>
+    <div class="footer-bottom-alt">
+      <span>© 2026 Café Loco · GK‑1, New Delhi</span>
+    </div>
+    <button id="backToTop" class="back-top" aria-label="Back to top">↑</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
